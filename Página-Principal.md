@@ -9,4 +9,6 @@ Actas de las Reuniones
 [Acta 6](https://docs.google.com/document/d/1V2VhUNgzJlDsI85uZHxDZchL4551dxUFm-_6Ijpo8_k/edit?usp=sharing)
 [Acta 7](https://docs.google.com/document/d/1nbeBg-Z-J-IHiH_cWlvKl2Dis1dKDSQFa0N4j8ACsXk/edit?usp=sharing)
 
+[Plan de Configuración](https://docs.google.com/document/d/1s9wegRRfJfQcQWoqFaqdGpn-GMaJ4O3M04PEChyb638/edit?usp=sharing)
+
 
